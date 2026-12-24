@@ -106,20 +106,17 @@ Analytics Engineer at **Instacart** with 9+ years of experience across the full 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=M2Chang&theme=tokyonight&show_icons=true&hide_border=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=M2Chang&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=M2Chang&theme=tokyonight&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" height="170" alt="GitHub Stats"/>
+  <img src="https://streak-stats.demolab.com/?user=M2Chang&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M2Chang&theme=tokyonight&show_icons=true&hide_border=true&layout=compact"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=M2Chang&theme=tokyonight" height="175" alt="Top Languages by Repo"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=M2Chang&theme=tokyonight&utcOffset=-5" height="175" alt="Commits by Hour (EST)"/>
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=M2Chang&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=M2Chang&theme=tokyo-night&hide_border=true" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M2Chang&theme=tokyonight" width="88%" alt="GitHub Contribution Activity"/>
 </div>
 
 ---
