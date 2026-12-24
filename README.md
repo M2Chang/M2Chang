@@ -125,8 +125,18 @@ Analytics Engineer at **PartnerStack** with 8+ years of experience across the fu
 
 ## 📌 Featured Projects
 
-<!-- Pin your top repos here — replace these placeholders with your actual projects -->
-> 🚧 Projects coming soon — check back shortly!
+### ⚔️ [RIFT.GG — Native Rust League of Legends Analytics & Companion](https://github.com/M2Chang/personal-riot)
+> **Rust · Tauri v2 · Next.js · TypeScript · Recharts · Riot Games API**
+- Built a standalone **11.5 MB native Windows desktop analytics app** (~35–50 MB RAM; migrated from a 154 MB Electron build) powered by an async Rust (`tokio` + `reqwest`) backend and local JSON time-series store.
+- Features **Match-V5 timeline & minimap analytics**, **Challenger statistical benchmarking** (5-axis playstyle radar + role-aware gap detection), **LP climb tracking & tilt/fatigue analytics**, **live Champ Select comp analysis**, and **zero-click post-game auto-debriefs** via the local League Client (LCU).
+
+| Project | Stack | Description |
+|---|---|---|
+| **[⚔️ RIFT.GG (`personal-riot`)](https://github.com/M2Chang/personal-riot)** | `Rust` `Tauri v2` `TypeScript` `Riot API` | Native Rust game-data analytics, Challenger benchmarking & League Client companion desktop app |
+| **[🍔 DBT-Uber_Eats](https://github.com/M2Chang/DBT-Uber_Eats)** | `dbt` `SQL` | Modular dbt analytics engineering & dimensional modeling pipeline inspired by Uber Eats datasets |
+| **[🏠 DBT-Learning-Airbnb](https://github.com/M2Chang/DBT-Learning-Airbnb)** | `dbt` `SQL` | End-to-end dbt transformations, tests, and data modeling on Airbnb listings and reviews |
+| **[🌦️ Weather-Reporting](https://github.com/M2Chang/Weather-Reporting)** | `Python` `REST APIs` | Live weather API ingestion pipeline with automated Python reporting and visualization |
+| **[🚲 NYC-Citi-Bike](https://github.com/M2Chang/NYC-Citi-Bike)** | `Python` `Jupyter` `Pandas` | Exploratory data analysis and ridership trend storytelling on NYC Citi Bike trip data |
 
 ---
 
