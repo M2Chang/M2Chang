@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Analytics+Engineer+%40+Instacart;Transforming+data+into+decisions;Python+%7C+SQL+%7C+dbt+%7C+Looker+%7C+GCP" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Analytics+Engineer+II+%40+Instacart;Transforming+data+into+decisions;Python+%7C+SQL+%7C+dbt+%7C+Snowflake+%7C+Airflow" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -23,7 +23,7 @@
 
 ## 🙋 About Me
 
-Analytics Engineer at **Instacart** with 9+ years of experience across the full data stack — from building LookML semantic layers and dbt models to orchestrating Airflow pipelines and engineering AI-native data access with MCP. I bridge the gap between raw data and business insight.
+Analytics Engineer II at **Instacart** with 9+ years of experience across the full data stack — from building LookML semantic layers and dbt models to orchestrating Airflow pipelines and engineering AI-native data access with MCP. I bridge the gap between raw data and business insight.
 
 > _"Transforming data into insights for informed decision-making"_
 
@@ -90,7 +90,7 @@ Analytics Engineer at **Instacart** with 9+ years of experience across the full 
 
 | Role | Company | Period |
 |------|---------|--------|
-| **Analytics Engineer** | Instacart | Nov 2026 – Present |
+| **Analytics Engineer II** | Instacart | Nov 2026 – Present |
 | **Analytics Engineer** | PartnerStack | Aug 2025 – Oct 2026 |
 | **Sr. BI Performance Analyst** | Metrolinx | Dec 2024 – Aug 2025 |
 | **Data Analyst / Data Engineer** | North One | Mar 2024 – Oct 2024 |
